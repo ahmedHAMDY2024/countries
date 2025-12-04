@@ -1,0 +1,45 @@
+.contaner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+}
+.contanerFlage {
+  background-color: hsl(209, 23%, 22%);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 10px;
+}
+.flagData {
+  width: 225px;
+  text-align: start;
+  padding-left: 30px;
+  /* background-color: aqua; */
+}
+
+.flagImg {
+  top: 0;
+  width: 250px;
+  height: 190px;
+  border-radius: 10px;
+}
+.flagImg:hover {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  box-shadow: 5px 5px 5px 10px #7bffff;
+  transform: rotate(360deg);
+  transition: all 2s;
+}
+.whiteFlag {
+  background-color: hsl(0, 0%, 99%);
+  color: hsl(209, 23%, 22%);
+  box-shadow: 1px 1px 5px hsl(0, 0%, 58%);
+}
+/* .flagDatawhite {
+  background-color: hsl(0, 0%, 99%);
+  color: hsl(209, 23%, 22%);
+} */

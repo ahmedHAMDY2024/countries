@@ -1,0 +1,1 @@
+export const contery=(value)=>({type:value , paylaod:'contery'})

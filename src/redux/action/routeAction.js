@@ -1,0 +1,1 @@
+export const routeAction=(Value)=>({type:Value,payload:'rout'})

@@ -1,0 +1,39 @@
+.navpar {
+  display: flex;
+  padding-left: 30px;
+  padding-right: 30px;
+  background-color: hsl(209, 23%, 22%);
+  justify-content: space-between;
+  align-items: center;
+  color: hsl(0, 100%, 100%);
+  box-shadow: 2px 2px 5px hsla(206, 81%, 83%, 0.6);
+  border-radius: 0 0 3px 3px;
+}
+.whiteNav {
+  background-color: hsl(0, 0%, 99%);
+  color: hsl(209, 23%, 22%);
+  box-shadow: 2px 2px 5px hsl(0, 0%, 58%);
+}
+button {
+  border-radius: 5px;
+  padding: 3px;
+  max-height: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 0;
+  background-color: hsl(209, 23%, 22%);
+  color: hsl(0, 100%, 100%);
+  gap: 5px;
+}
+button:hover {
+  cursor: pointer;
+}
+.btnwhiteMode{
+    background-color: hsl(0, 100%, 100%);
+    color: hsl(200, 15%, 8%);
+}
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  background-color: transparent;
+}

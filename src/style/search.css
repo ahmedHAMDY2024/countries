@@ -1,0 +1,49 @@
+.search {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 30px;
+  padding-right: 30px;
+  align-items: center;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+.whiteSearch {
+  /* background-color: hsl(0, 29%, 66%);
+  color: hsl(209, 23%, 22%); */
+}
+.btn {
+  background-color: hsl(209, 23%, 22%);
+  color: hsl(0, 100%, 100%);
+  border: 0;
+  height: 55px;
+  border-radius: 10px 0 0 10px;
+  padding: 3px;
+}
+.select {
+  width: 150px;
+  height: 35px;
+  background-color: hsl(209, 23%, 22%);
+  color: hsl(0, 100%, 100%);
+  border-radius: 5px;
+  border: 0;
+  padding: 5px;
+}
+.input {
+  background-color: hsl(209, 23%, 22%);
+  height: 38px;
+  border-radius: 0 10px 10px 0;
+  width: 400px;
+  border: 0;
+}
+.whiteinpute {
+  background-color: hsl(0, 100%, 100%);
+  color: hsl(200, 15%, 8%);
+}
+.searchPyCantry {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.material-symbols-outlined {
+  background-color: transparent;
+}
